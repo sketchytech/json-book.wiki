@@ -12,7 +12,7 @@ or it can be an array of strings and objects:
     {
         "i": "paragraph"
     },
-    "withastyledelement."
+    "with a styled element."
 ]
 ```
 
