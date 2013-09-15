@@ -5,5 +5,5 @@ Editors will be able to use XML, the same XML that they import into InDesign to 
 If editors and publishers wish, they can use the native JSON structure but tools are being constructed that will make this unnecessary and will come in a variety of forms:
 
 1. Simple conversion from XML to JSON on the fly
-2. Editor walkthroughs, passing over each element to determine the meaning of the tag for the JSON
+2. Editor walkthroughs, passing over each element to determine the meaning of the tag for the JSON file
 3. Creation from scratch using a GUI
