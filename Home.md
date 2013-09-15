@@ -6,4 +6,4 @@ If editors and publishers wish, they can use the native JSON structure but tools
 
 1. Simple conversion from XML to JSON on the fly
 2. Editor walkthroughs, passing over each element to determine the meaning of the tag for the JSON file
-3. Creation from scratch using a GUI
+3. Creation of json-book format files from scratch using a GUI
