@@ -60,7 +60,7 @@ And they will be paired with a reference list where entries can be written with 
 ["surname","first names or initials","date","reference text","link","DOI"]
 ```
 
-Where multiple authors exist an array with an even number of entries is require to pair surname and forenames.
+Where multiple authors exist an array with an even number of entries is required to pair surname and forenames.
 
 ```
 [["author1 surname","author1 forenames","author2 surname","author2 forenames"],"date","reference text","link","DOI"]
