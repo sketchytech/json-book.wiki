@@ -82,24 +82,7 @@ It is not a question of either/or - all approaches to book titles can be used wi
     ],
     "authority",
     "autobiography",
-    {
-        "person": "Bacon, Francis"
-    },
-    {
-        "person": "Baker, Nicholson"
-    },
-    {
-        "person": "Barbauld, Anna"
-    },
-    {
-        "person": "Barry, Kevin"
-    },
-    [
-        {
-            "i": "Atlantic City"
-        }
-    ],
-    {
+     {
         "person": [
             "Barry",
             "Sebastian"
@@ -107,7 +90,7 @@ It is not a question of either/or - all approaches to book titles can be used wi
     },
     [
         {
-            "i": "Secret Scripture"
+            "i": "Atlantic City"
         }
     ]
 ]
