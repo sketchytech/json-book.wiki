@@ -1,6 +1,6 @@
 The power and importance of json-book is the way in which it uses the organizational structure of JSON in order to enhance interactivity. In this way it aims to make the task of the programmer and the editor as simple as possible, thus empowering both to do their work to the highest standard without time-consuming additional tasks.
 
-Editors will be able to use XML, the same XML that they import into InDesign to produce books in the form of EPUB, KF8, PDF and API data. Programmers will be empowered to work with strings, arrays and objects and not be required to make multiple passes at XML to render their outputs.
+Editors will be able to use XML, the same XML that they import into InDesign to produce books in the form of web app, EPUB, KF8, PDF and API data. Programmers will be empowered to work with strings, arrays and objects and not be required to make multiple passes at XML to render their outputs.
 
 If editors and publishers wish, they can use the native JSON structure - which it is possible to read and create in a text editor - but tools are being constructed that will make this unnecessary and will come in a variety of forms:
 
