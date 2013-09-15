@@ -95,3 +95,5 @@ It is not a question of either/or - all approaches to book titles can be used wi
     ]
 ]
 ```
+
+There is no linking to pages involved because the parser uses intelligent search instead to find and return matched terms in the text dynamically.
