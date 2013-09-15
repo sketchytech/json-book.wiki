@@ -226,4 +226,4 @@ Finally, metadata. Metadata is simply an object inserted within the book object 
     }
 }
 ```
-**At present this is metadata example is greatly simplified and will be expanded.**
+**At present this is metadata example is greatly simplified and will be expanded. An example for linking images will also be provided in the near future.**
