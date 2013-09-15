@@ -217,7 +217,7 @@ The reference list can be placed anywhere within the chapter array (or book arra
 
 Typically the order that references are arranged within the array is the order in which they'll appear in any reference list, but if required an automated sort could be performed by the parser, removing the necessity for the editor to place in alpha or date order and for the reference list to be reorganized dynamically by author or date, or even in more complex scenarios by type (e.g. journal article, edited book, etc.).
 
-Finally, metadata. Metadata is simply an object inserted within the book object array:
+Metadata. Metadata is simply an object inserted within the book object array:
 ```
 {
     "metadata": {
@@ -242,15 +242,21 @@ The index is an object featured in the book-level array and adhering to the foll
 
 For titles or other words (beginning with a, an or the) that are reversed like Pregnant Widow, we can use the same approach as the "person" object. It might be:
 
-`{"reverse":["Pregnant Widow","The"]}`
+```
+{"reverse":["Pregnant Widow","The"]}
+```
 
 or rather:
 
-`{"reverse":{"i":["Pregnant Widow","The"]}}`
+```
+{"reverse":{"i":["Pregnant Widow","The"]}}
+```
 
 which will search for The Pregnant Widow in the text. If however more specific object terms were used like:
 
-`{"book":["Pregnant Widow","The"]}`
+```
+{"book":["Pregnant Widow","The"]}
+```
 
 then the parser would also know to italicize. In addition, instead of `{"i":"book title"}` we could use `{"book":["Pregnant Widow","The"]}` and `{"book":"Northanger Abbey"}` reversing wherever an array exists but always italicizing.
 
