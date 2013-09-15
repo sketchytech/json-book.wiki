@@ -82,7 +82,7 @@ It is not a question of either/or - all approaches to book titles can be used wi
     ],
     "authority",
     "autobiography",
-     {
+    {
         "person": [
             "Barry",
             "Sebastian"
