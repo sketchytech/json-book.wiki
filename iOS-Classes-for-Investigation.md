@@ -1,0 +1,9 @@
+The easiest method for replicating web interface of a json-book parser would be to use a UIWebView within iOS to display the text and communicate through JavaScript. The alternative is to employ the use of Core Text and frame setting. Here are a list of links and classes to assist in the development of a 'core' level app that will be able to take advantage of more advanced typesetting:
+
+[CTFramesetter Reference](https://developer.apple.com/library/ios/documentation/Carbon/Reference/CTFramesetterRef/Reference/reference.html#//apple_ref/c/func/CTFramesetterSuggestFrameSizeWithConstraints)
+
+[Text, Web, and Editing Programming Guide for iOS](https://developer.apple.com/library/ios/documentation/StringsTextFonts/Conceptual/TextAndWebiPhoneOS/CustomTextProcessing/CustomTextProcessing.html) - describes hit testing, word completion, etc.
+
+[StackOverflow Resizing UITextView] (http://stackoverflow.com/questions/728704/resizing-uitextview)
+
+[CTFontDescriptor Reference] (https://developer.apple.com/library/ios/documentation/Carbon/Reference/CTFontDescriptorRef/Reference/reference.html#//apple_ref/c/tdef/CTFontDescriptorRef) - link to hit testing? 
