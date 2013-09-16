@@ -7,3 +7,7 @@ The easiest method for replicating web interface of a json-book parser would be 
 [StackOverflow Resizing UITextView] (http://stackoverflow.com/questions/728704/resizing-uitextview)
 
 [CTFontDescriptor Reference] (https://developer.apple.com/library/ios/documentation/Carbon/Reference/CTFontDescriptorRef/Reference/reference.html#//apple_ref/c/tdef/CTFontDescriptorRef) - link to hit testing? 
+
+[Core Text Tutorial for iOS: Making a Magazine App - Marin Todorov] (http://www.raywenderlich.com/4147/core-text-tutorial-for-ios-making-a-magazine-app)
+
+[Laying out text with CoreText - Cocoaphony] (http://robnapier.net/blog/laying-out-text-with-coretext-547)
