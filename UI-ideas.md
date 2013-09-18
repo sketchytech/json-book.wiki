@@ -14,7 +14,7 @@ Notes: Tapping outside a paragraph hides/shows the top border. The number at the
 
 ![Screen with top border tapped away](http://developer.gylphi.co.uk/json-book/screenshots/screen3.jpg)
 
-Note: For more examples of hope notes and references can expand see [YouTube examples] (http://www.youtube.com/watch?v=bZXXf0TJCxI&feature=c4-overview&list=UUJRU6oODXwQyGyy9lvIZhmQ)
+Note: For more examples of how notes and references can expand see [YouTube examples] (http://www.youtube.com/watch?v=bZXXf0TJCxI&feature=c4-overview&list=UUJRU6oODXwQyGyy9lvIZhmQ)
 
 ### Merging scrolling and paging
 
