@@ -1,3 +1,9 @@
+When I read scrolling text, I generally scroll to the middle of the window the text I'm reading making the lower 50% a distraction. Of course we need some of that lower 50% to show what comes next, but when the text flows off the bottom of the window and beyond then it becomes too much and creates an urgency to move on and scroll through it all. It is therefore necessary to find an optimal amount of whitespace for the lower part of the window (and it seems to me this should be a percentage not a fixed amount).
+
+Not only would this white-space area provide less distraction it could further work to orientate the reader through numbering/progress (like we have page numbers in a book). This would be subtle and provide a way to also bookmark (see notes below).
+
+The white-space at the top is important for the opening of a chapter, as it is in a book, but the text flowing off the top isn't as distracting as that coming up from the bottom, so the reader might choose to tap and dismiss this top (semi-transparent) white-space. Although dismissing the top white-space won't dismiss the bottom one (and the bottom white-space should only ever need to be dismissed to display full-page images).  
+
 ### Restrict the area of text using top and bottom borders, to make it easier to focus and read scrolling text
 
 ![Screen with white borders top and bottom](http://developer.gylphi.co.uk/json-book/screenshots/screen1.jpg)
