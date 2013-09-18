@@ -16,7 +16,7 @@ TODO: In top border shift 'Contents' text to left and 'Index' to right then repl
 
 Notes: Tapping outside a paragraph hides/shows the top border. The number at the bottom is a percentage or progress number to orientate the reader. Tapping it turns it red and stores a bookmark. Tapping to the left of the number takes you to the previous bookmark (and appropriate place in text) and tapping on the right takes you forward to the next one. Idea: a long press on the number could open a list of all bookmarks.
 
-### Example of a paragraph note open in this view
+### Example of a paragraph comment open
 
 ![Screen with top border tapped away](http://developer.gylphi.co.uk/json-book/screenshots/screen3.jpg)
 
