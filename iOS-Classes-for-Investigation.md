@@ -14,4 +14,4 @@ The easiest method for replicating web interface of a json-book parser would be 
 
 ### Connectivity and downloading json-book files from the Internet
 
-[Apple's Reachability example code - detect Internet connection] (https://developer.apple.com/library/ios/samplecode/Reachability/Introduction/Intro.html#//apple_ref/doc/uid/DTS40007324-Intro-DontLinkElementID_2)
+[Apple's Reachability example code] (https://developer.apple.com/library/ios/samplecode/Reachability/Introduction/Intro.html#//apple_ref/doc/uid/DTS40007324-Intro-DontLinkElementID_2) - detect Internet connection
