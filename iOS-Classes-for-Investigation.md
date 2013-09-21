@@ -11,3 +11,7 @@ The easiest method for replicating web interface of a json-book parser would be 
 [Core Text Tutorial for iOS: Making a Magazine App - Marin Todorov] (http://www.raywenderlich.com/4147/core-text-tutorial-for-ios-making-a-magazine-app)
 
 [Laying out text with CoreText - Cocoaphony] (http://robnapier.net/blog/laying-out-text-with-coretext-547)
+
+### Connectivity and downloading json-book files from the Internet
+
+[Apple's Reachability example code - detect Internet connection] (https://developer.apple.com/library/ios/samplecode/Reachability/Introduction/Intro.html#//apple_ref/doc/uid/DTS40007324-Intro-DontLinkElementID_2)
