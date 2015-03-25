@@ -75,8 +75,6 @@ These fit together in a chapter like this
 }
 ```
 
-Links and citations need a bit more information.
-
 Links are written:
 
 ```
@@ -108,114 +106,16 @@ Citations are more specific and look like this:
 
 ```
 {
-    "citation": [
-        "surname",
-        "first names or initials",
-        "date",
-        "page numbers"
-    ]
+    "citation": ["text",
+    "reference": {"surname":"Levings","forename":"Anthony","date":2015,"title":"Great Book","subtitle":"The Best Book","publisher":"Gylphi","place":"Canterbury","DOI":"10.1002/0470841559", "id":"A178"}]
 }
 ```
 
-And they will be paired with a reference list where entries can be written with a chosen level of richness and complexity based on needs. While a reference could simply be a string, the simplest useful reference structure  is:
+The full reference doesn't have to be given inline, the DOI (ISBN?) or some other id number can replace the reference and this will link to a reference at the end of the text:
 
 ```
-[
-    "surname",
-    "first names or initials",
-    "date",
-    "edited",
-    "reference text",
-    "link",
-    "DOI"
-]
+{"references": [{"surname":"Levings","forename":"Anthony","date":2015,"title":"Great Book","subtitle":"The Best Book","publisher":"Gylphi","place":"Canterbury","DOI":"10.1002/0470841559","id":"A178"}]}
 ```
-
-The edited string can be edited, author or empty, or non-existent. The parser will search the array for a match to edited and if found will include (ed.) or (eds) in reference list.
-
-Where multiple authors exist an array with an even number of entries is required to pair surname and forenames.
-
-```
-[
-    [
-        "author1 surname",
-        "author1 forenames",
-        "author2 surname",
-        "author2 forenames"
-    ],
-    "date",
-    "authored",
-    "reference text",
-    "link",
-    "DOI"
-]
-```
-
-It could be made more complex if access to a high level of meta-data was necessary:
-
-```
-[
-    [
-        "author1 surname",
-        "author1 forenames",
-        "author2 surname",
-        "author2 forenames"
-    ],
-    "chapter title",
-    "chapter subtitle",
-    {
-        "book": [
-            [
-                "editor1 surname",
-                "editor1 forenames",
-                "editor2 surname",
-                "editor2 forenames"
-            ],
-            "title",
-            "subtitle",
-            "city",
-            "publisher",
-            "ISBN"
-        ]
-    },
-    "page numbers",
-    "linking URL",
-    "DOI"
-]
-```
-
-All of this relies on a structured logic whereby if elements are not required they are given as an empty string. The former simple structure is the preferred approach but the latter can be employed or adapted for more demanding work.
-
-The reference list can be placed anywhere within the chapter array (or book array if preferred) and is an object containing an array:
-
-```
-{
-    "references": [
-        [
-            "surname",
-            "first names or initials",
-            "date",
-            "reference text",
-            "link",
-            "DOI"
-        ],
-        [
-            [
-                "author1 surname",
-                "author1 forenames",
-                "author2 surname",
-                "author2 forenames"
-            ],
-            "date",
-            "reference text",
-            "link",
-            "DOI"
-        ]
-    ]
-}
-```
-
-Typically the order that references are arranged within the array is the order in which they'll appear in any reference list, but if required an automated sort could be performed by the parser, removing the necessity for the editor to place in alpha or date order and for the reference list to be reorganized dynamically by author or date, or even in more complex scenarios by type (e.g. journal article, edited book, etc.).
 
 Metadata. Metadata is simply an object inserted within the book object array:
 ```
