@@ -107,14 +107,36 @@ Citations are more specific and look like this:
 ```
 {
     "citation": ["text",
-    "reference": {"surname":"Levings","forename":"Anthony","date":2015,"title":"Great Book","subtitle":"The Best Book","publisher":"Gylphi","place":"Canterbury","DOI":"10.1002/0470841559", "id":"A178"}]
+    "reference": {
+                 "surname":"Levings",
+                 "forename":"Anthony",
+                 "date":2015,
+                 "title":"Great Book",
+                 "subtitle":"The Best Book",
+                 "publisher":"Gylphi",
+                 "place":"Canterbury",
+                 "DOI":"10.1002/0470841559", 
+                 "id":"A178"
+                  }]
 }
 ```
+Where there are a series of authors use an array of surnames and forenames. These arrays should be evenly balanced in number.
 
 The full reference doesn't have to be given inline, the DOI (ISBN?) or some other id number can replace the reference and this will link to a reference at the end of the text:
 
 ```
-{"references": [{"surname":"Levings","forename":"Anthony","date":2015,"title":"Great Book","subtitle":"The Best Book","publisher":"Gylphi","place":"Canterbury","DOI":"10.1002/0470841559","id":"A178"}]}
+{"references": [{
+                 "surname":"Levings",
+                 "forename":"Anthony",
+                 "date":2015,
+                 "title":"Great Book",
+                 "subtitle":"The Best Book",
+                 "publisher":"Gylphi",
+                 "place":"Canterbury",
+                 "DOI":"10.1002/0470841559", 
+                 "id":"A178"
+                  }]
+}
 ```
 
 Metadata. Metadata is simply an object inserted within the book object array:
