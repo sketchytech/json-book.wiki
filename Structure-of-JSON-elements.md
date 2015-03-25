@@ -1,4 +1,4 @@
-A book is an array of chapters, a chapter is an object with an array of paragraphs, headings, notes, references, images, and so on. A paragraph can be either a single string within the chapter's array"
+A book is an array of chapters, a chapter is an array of paragraphs, headings, notes, references, images, and so on. A paragraph can be either a single string within the chapter's array
  
 ```
 "This is a paragraph in its simplest form."
