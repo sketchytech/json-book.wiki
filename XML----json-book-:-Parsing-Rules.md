@@ -69,7 +69,7 @@ The chapter is an array. XML is parsed and each tag worked through:
     ]
 }
 ```
-Unnecessary nesting is to be discouraged and dividers without purpose eliminated.
+Assume first h1 to be chapter title, and if followed by h2 then this to be subtitle. (Extract authors in edited collections where possible or prompt user for name if the book is set to edited collection type.) Unnecessary nesting is to be discouraged and dividers without purpose eliminated.
 
 When it comes to preparing for output, tags not part of the spec being prepared for can be highlighted and the user prompted to suggest an alternate tag for that output method, e.g. here's an array of all HTML elements: 
 ```
