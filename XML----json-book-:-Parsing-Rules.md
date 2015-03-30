@@ -1,7 +1,7 @@
 The chapter is an array. XML is parsed and each tag worked through:
 
 * objects are created `{"\<html element\>":"text"}` and added to the chapter's body array
-* if there are attributes then these are added too `{"\<html element\>":"text","class":"myClass","id":"myID"}`
+* if there are attributes then these are added too `{"\<html element\>":"text","attributes":{"class":"myClass","id":"myID"}}`
 * if the text within the tag has styles then `{"\<html element\>":["text ",{"i":"italic"}]}`
 * paragraphs without styled text or any other internal tags can be written as a string, but normally paragraphs will be represented as an array: `["This is a paragraph. It contains ",{"b":"bold"}, " text.",{"note":"This paragraph has a note"}]`
 * headings sit outside of paragraphs as they do in standard html, divs contain paragraphs and other elements, so a chapter array might look as follows.
